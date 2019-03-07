@@ -29,7 +29,7 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 ### Django
 
-* [Django 2.1.7](https://www.djangoproject.com/)- Python Web framework
+* [Django 2.1.7](https://docs.djangoproject.com/en/2.1/) - Python Web framework Documentation
 
 * [Django 2.x Basic Commands](https://gist.github.com/bradtraversy/0df61e9b306db3d61eb24793b6b7132d)
 
