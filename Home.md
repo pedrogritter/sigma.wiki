@@ -35,6 +35,8 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 * [Django Packages](https://djangopackages.org/)- A directory of reusable apps, sites, tools, and more for your Django projects.
 
+* [Python Official **Tutorial**](https://docs.djangoproject.com/en/2.1/intro/tutorial01/)
+
 *  [**Tutorial** Django 1h Crash Course](https://www.youtube.com/watch?v=D6esTdOLXh4&t=1461s) - The framework and its advantages. The MTV (Model-Template-View) design pattern, setup a virtual environment, look at the core Django files and build the app.
 
 * [Creating a landing page in Django](https://kholinlabs.com/creating-a-landing-page-in-django)
