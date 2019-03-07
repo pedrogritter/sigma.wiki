@@ -79,7 +79,7 @@ ____________________________________________________________________
 
 * [Running Heroku Apps Locally](https://devcenter.heroku.com/articles/heroku-local) 
 
-* [Managing Multiple Environments(Dev/Production) for an App ](https://devcenter.heroku.com/articles/heroku-local) 
+* [Managing Multiple Environments(Dev/Production) for an App ](https://devcenter.heroku.com/articles/git) 
 
 * [**Tutorial** Django 2.1 - Hosting and deploying app on Heroku](https://www.youtube.com/watch?v=MoX36izzEWY)
 
