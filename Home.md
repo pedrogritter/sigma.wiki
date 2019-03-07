@@ -27,6 +27,10 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 * [How To Use PostgreSQL with your Django Application on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-django-application-on-ubuntu-14-04)
 
+* [Select a Database](https://www.tutorialspoint.com/postgresql/postgresql_select_database.htm)
+
+* [Show all tables in DB](http://www.postgresqltutorial.com/postgresql-show-tables/)
+
 ### Django
 
 * [Django 2.1.7](https://docs.djangoproject.com/en/2.1/) - Python Web framework Documentation
