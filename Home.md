@@ -37,6 +37,8 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 *  [**Tutorial** Django 1h Crash Course](https://www.youtube.com/watch?v=D6esTdOLXh4&t=1461s) - The framework and its advantages. The MTV (Model-Template-View) design pattern, setup a virtual environment, look at the core Django files and build the app.
 
+* [Creating a landing page in Django](https://kholinlabs.com/creating-a-landing-page-in-django)
+
 * [Simple CRUD App with Django & Vue.js](https://medium.com/quick-code/crud-app-using-vue-js-and-django-516edf4e4217) - How to make a simple CRUD application using Vue.js 2.x and Django 2.0.2. Vue.js is used for building user interfaces and Django, a high level python Development framework that encourages rapid Develpoment.
 
 ____________________________________________________________________
