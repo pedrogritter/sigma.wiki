@@ -63,6 +63,8 @@ ____________________________________________________________________
 
 * [**Tutorial** Vue.js 2.0 in 60 Minutes](https://www.youtube.com/watch?v=z6hQqgvGI4Y&t=106s) - Covers all of the fundamentals of the Vue.js 2.0 JavaScript framework. 
 
+*[**Tutorial** The Vue Tutorial for 2018 - Learn Vue 2 in 65 Minutes](https://www.youtube.com/watch?v=78tNYZUS-ps) - learn all about the major topics surrounding Vue 2 while building an actual app.
+
 ### Bulma
 * [Bulma](https://bulma.io)- Modern CSS Framework
 
