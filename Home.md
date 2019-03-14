@@ -65,7 +65,7 @@ ____________________________________________________________________
 
 * [**Tutorial** The Vue Tutorial for 2018 - Learn Vue 2 in 65 Minutes](https://www.youtube.com/watch?v=78tNYZUS-ps) - learn all about the major topics surrounding Vue 2 while building an actual app.
 
-*[Avoid Vue.js DOM Templates](https://medium.com/js-dojo/why-you-should-avoid-vue-js-dom-templates-80cd4c4b2b63) - Why You Should Avoid Vue.js DOM Templates
+* [Avoid Vue.js DOM Templates](https://medium.com/js-dojo/why-you-should-avoid-vue-js-dom-templates-80cd4c4b2b63) - Why You Should Avoid Vue.js DOM Templates
 
 
 ### Bulma
