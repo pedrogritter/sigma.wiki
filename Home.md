@@ -67,6 +67,8 @@ ____________________________________________________________________
 
 * [Avoid Vue.js DOM Templates](https://medium.com/js-dojo/why-you-should-avoid-vue-js-dom-templates-80cd4c4b2b63) - Why You Should Avoid Vue.js DOM Templates
 
+* [Vue.js In A Django Template](https://vsupalov.com/vue-js-in-django-template/) - Here’s a step-by step example, how you can switch from vanilla Django templates without JavaScript (or jQuery), towards adding progressive enhancements with Vue.
+
 
 ### Bulma
 * [Bulma](https://bulma.io)- Modern CSS Framework
