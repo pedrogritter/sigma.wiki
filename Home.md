@@ -43,6 +43,8 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 *  [**Tutorial** Django 1h Crash Course](https://www.youtube.com/watch?v=D6esTdOLXh4&t=1461s) - The framework and its advantages. The MTV (Model-Template-View) design pattern, setup a virtual environment, look at the core Django files and build the app.
 
+* [**Writing reusable Django applications**](http://www.youtube.com/watch?v=A-S0tqpPga4)
+
 * [Creating a landing page in Django](https://kholinlabs.com/creating-a-landing-page-in-django)
 
 * [Authentication with Mutliple User Types](https://simpleisbetterthancomplex.com/tutorial/2018/01/18/how-to-implement-multiple-user-types-with-django.html) 
