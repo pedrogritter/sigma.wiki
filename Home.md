@@ -49,6 +49,8 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 * [Authentication with Mutliple User Types](https://simpleisbetterthancomplex.com/tutorial/2018/01/18/how-to-implement-multiple-user-types-with-django.html) 
 
+* [Python Django **Tutorial**: Full-Featured Web App - User Registration ](https://www.youtube.com/watch?v=q4jPR-M0TAQ) 
+
 * [Documentation for django-profiles](https://bitbucket.org/ubernostrum/django-profiles/wiki/Home) - a simple application which provides basic features for working with custom user profiles in Django projects.
 
 * [Simple CRUD App with Django & Vue.js](https://medium.com/quick-code/crud-app-using-vue-js-and-django-516edf4e4217) - How to make a simple CRUD application using Vue.js 2.x and Django 2.0.2. Vue.js is used for building user interfaces and Django, a high level python Development framework that encourages rapid Develpoment.
@@ -95,8 +97,6 @@ ____________________________________________________________________
 * [Deploying Python and Django Apps on Heroku](https://devcenter.heroku.com/articles/deploying-python)
 
 * [Migrating your Django Project to Heroku](https://realpython.com/migrating-your-django-project-to-heroku) 
-
-* [Python Django **Tutorial**: Full-Featured Web App - User Registration ](https://www.youtube.com/watch?v=q4jPR-M0TAQ) 
 
 * [Running Heroku Apps Locally](https://devcenter.heroku.com/articles/heroku-local) 
 
