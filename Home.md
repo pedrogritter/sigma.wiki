@@ -96,6 +96,8 @@ ____________________________________________________________________
 
 * [Migrating your Django Project to Heroku](https://realpython.com/migrating-your-django-project-to-heroku) 
 
+* [Python Django **Tutorial**: Full-Featured Web App - User Registration ](https://www.youtube.com/watch?v=q4jPR-M0TAQ) 
+
 * [Running Heroku Apps Locally](https://devcenter.heroku.com/articles/heroku-local) 
 
 * [Managing Multiple Environments(Dev/Production) for an App ](https://devcenter.heroku.com/articles/git) 
