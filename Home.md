@@ -47,9 +47,11 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 * [Creating a landing page in Django](https://kholinlabs.com/creating-a-landing-page-in-django)
 
-* [Authentication with Mutliple User Types](https://simpleisbetterthancomplex.com/tutorial/2018/01/18/how-to-implement-multiple-user-types-with-django.html) 
+* [The Ultimate Guide to Django Redirects](https://realpython.com/django-redirects/) - everything you need to know about HTTP redirects and how to deal with them in Django.
 
 * [Python Django **Tutorial**: Full-Featured Web App - User Registration ](https://www.youtube.com/watch?v=q4jPR-M0TAQ) 
+
+* [Authentication with Mutliple User Types](https://simpleisbetterthancomplex.com/tutorial/2018/01/18/how-to-implement-multiple-user-types-with-django.html) 
 
 * [Documentation for django-profiles](https://bitbucket.org/ubernostrum/django-profiles/wiki/Home) - a simple application which provides basic features for working with custom user profiles in Django projects.
 
