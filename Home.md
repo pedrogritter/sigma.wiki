@@ -46,6 +46,7 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 * [**Writing reusable Django applications**](http://www.youtube.com/watch?v=A-S0tqpPga4)
 
 * [Creating a landing page in Django](https://kholinlabs.com/creating-a-landing-page-in-django)
+* [**Tutorial Django Design Patterns - URLs Best Practises**]()
 
 * [The Ultimate Guide to Django Redirects](https://realpython.com/django-redirects/) - everything you need to know about HTTP redirects and how to deal with them in Django.
 
