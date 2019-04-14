@@ -80,6 +80,10 @@ ____________________________________________________________________
 
 * [Vue.js In A Django Template](https://vsupalov.com/vue-js-in-django-template/) - Here’s a step-by step example, how you can switch from vanilla Django templates without JavaScript (or jQuery), towards adding progressive enhancements with Vue.
 
+* [Element Vue 2.0](http://element.eleme.io/#/en-US/) - Element, a Vue 2.0 based component library for developers, designers and product managers
+
+
+
 
 ### Bulma
 * [Bulma](https://bulma.io)- Modern CSS Framework
