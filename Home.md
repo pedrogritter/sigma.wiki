@@ -116,3 +116,4 @@ ____________________________________________________________________
 
 * [**Tutorial** Django 2.1 - Hosting and deploying app on Heroku](https://www.youtube.com/watch?v=MoX36izzEWY)
 
+* [Heroku restart Postgres DB](https://gist.github.com/zulhfreelancer/ea140d8ef9292fa9165e)
