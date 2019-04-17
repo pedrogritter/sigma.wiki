@@ -59,6 +59,8 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 * [Simple CRUD App with Django & Vue.js](https://medium.com/quick-code/crud-app-using-vue-js-and-django-516edf4e4217) - How to make a simple CRUD application using Vue.js 2.x and Django 2.0.2. Vue.js is used for building user interfaces and Django, a high level python Development framework that encourages rapid Develpoment.
 
 * [Django Boilerplate Code Snippets](https://github.com/CoreyMSchafer/code_snippets/tree/master/Django_Blog) -  A Django blog code for examples.
+
+* [Django Confirmation Email Example](https://frfahim.github.io/post/django-registration-with-confirmation-email/)
 ____________________________________________________________________
 #### Templating
 
